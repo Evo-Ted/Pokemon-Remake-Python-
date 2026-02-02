@@ -4,9 +4,10 @@ Un jeu Pokémon créé avec Python et Pygame, inspiré des jeux classiques de la
 
 ## 📋 Prérequis
 
-- Python 3.13 ou supérieur
+- Python 3.13 de préférence (pas Python 3.14 car pas encore pris en charge)
 - Pygame 2.6.0 ou supérieur
 - Bibliothèque `requests` pour télécharger les sprites depuis PokeAPI
+- Bibliothèque `pyperclip` (importée mais optionnelle)
 
 ## 🚀 Installation
 
@@ -18,7 +19,7 @@ cd PokemonRemake
 
 2. Installez les dépendances :
 ```bash
-pip install pygame requests
+pip install pygame requests pyperclip
 ```
 
 3. Lancez le jeu :
