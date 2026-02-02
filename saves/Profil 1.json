@@ -1,0 +1,441 @@
+{
+  "profile": "Profil 1",
+  "money": 11750,
+  "inventory": {
+    "Masterball": 37,
+    "Multi-Exp": 1
+  },
+  "ct_moves": {},
+  "equipe": [
+    {
+      "name": "Evoli",
+      "level": 20,
+      "hp": 36,
+      "attack": 17,
+      "defense": 19,
+      "speed": 18,
+      "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "exp": 997,
+      "exp_to_next": 1582,
+      "current_hp": 36,
+      "moves": [
+        {
+          "name": "baby-doll-eyes",
+          "name_fr": "Regard Touchant",
+          "type": "Fée",
+          "damage_class": "status",
+          "stat_changes": [
+            {
+              "change": -1,
+              "stat": {
+                "name": "attack",
+                "url": "https://pokeapi.co/api/v2/stat/2/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 9,
+          "power": 45,
+          "pp": 35,
+          "max_pp": 35
+        },
+        {
+          "name": "double-kick",
+          "name_fr": "Double Pied",
+          "type": "Combat",
+          "damage_class": "physical",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 10,
+          "power": 45,
+          "pp": 35,
+          "max_pp": 35
+        },
+        {
+          "name": "growl",
+          "name_fr": "Rugissement",
+          "type": "Normal",
+          "damage_class": "status",
+          "stat_changes": [
+            {
+              "change": -1,
+              "stat": {
+                "name": "attack",
+                "url": "https://pokeapi.co/api/v2/stat/2/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 16,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "refresh",
+          "name_fr": "Régénération",
+          "type": "Normal",
+          "damage_class": "status",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 20,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        }
+      ],
+      "refused_moves": [],
+      "forgotten_moves": []
+    },
+    {
+      "name": "Lianaja",
+      "level": 21,
+      "hp": 53,
+      "attack": 28,
+      "defense": 34,
+      "speed": 37,
+      "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+      "exp": 1818,
+      "exp_to_next": 2207,
+      "current_hp": 53,
+      "moves": [
+        {
+          "name": "growth",
+          "name_fr": "Croissance",
+          "type": "Normal",
+          "damage_class": "status",
+          "stat_changes": [
+            {
+              "change": 1,
+              "stat": {
+                "name": "attack",
+                "url": "https://pokeapi.co/api/v2/stat/2/"
+              }
+            },
+            {
+              "change": 1,
+              "stat": {
+                "name": "special-attack",
+                "url": "https://pokeapi.co/api/v2/stat/4/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 13,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "magical-leaf",
+          "name_fr": "Feuille Magik",
+          "type": "Plante",
+          "damage_class": "special",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 16,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "leaf-tornado",
+          "name_fr": "Phytomixeur",
+          "type": "Plante",
+          "damage_class": "special",
+          "stat_changes": [
+            {
+              "change": -1,
+              "stat": {
+                "name": "accuracy",
+                "url": "https://pokeapi.co/api/v2/stat/7/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 16,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "leech-seed",
+          "name_fr": "Vampigraine",
+          "type": "Plante",
+          "damage_class": "status",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 20,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        }
+      ],
+      "refused_moves": [],
+      "forgotten_moves": []
+    },
+    {
+      "name": "Polarhume",
+      "level": 23,
+      "hp": 60,
+      "attack": 36,
+      "defense": 24,
+      "speed": 24,
+      "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png",
+      "exp": 780,
+      "exp_to_next": 2665,
+      "current_hp": 60,
+      "moves": [
+        {
+          "name": "icy-wind",
+          "name_fr": "Vent Glace",
+          "type": "Glace",
+          "damage_class": "special",
+          "stat_changes": [
+            {
+              "change": -1,
+              "stat": {
+                "name": "speed",
+                "url": "https://pokeapi.co/api/v2/stat/6/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 13,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "play-nice",
+          "name_fr": "Camaraderie",
+          "type": "Normal",
+          "damage_class": "status",
+          "stat_changes": [
+            {
+              "change": -1,
+              "stat": {
+                "name": "attack",
+                "url": "https://pokeapi.co/api/v2/stat/2/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 15,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "fury-swipes",
+          "name_fr": "Combo-Griffe",
+          "type": "Normal",
+          "damage_class": "physical",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 17,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "brine",
+          "name_fr": "Saumure",
+          "type": "Eau",
+          "damage_class": "special",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 21,
+          "power": 75,
+          "pp": 20,
+          "max_pp": 20
+        }
+      ],
+      "refused_moves": [],
+      "forgotten_moves": []
+    },
+    {
+      "name": "Axoloto",
+      "level": 25,
+      "hp": 62,
+      "attack": 23,
+      "defense": 23,
+      "speed": 15,
+      "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/194.png",
+      "exp": 574,
+      "exp_to_next": 3145,
+      "current_hp": 62,
+      "refused_moves": [],
+      "forgotten_moves": [],
+      "moves": [
+        {
+          "name": "slam",
+          "name_fr": "Souplesse",
+          "type": "Normal",
+          "damage_class": "physical",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 11,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "mud-shot",
+          "name_fr": "Tir de Boue",
+          "type": "Sol",
+          "damage_class": "special",
+          "stat_changes": [
+            {
+              "change": -1,
+              "stat": {
+                "name": "speed",
+                "url": "https://pokeapi.co/api/v2/stat/6/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 16,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "mud-bomb",
+          "name_fr": "Boue-Bombe",
+          "type": "Sol",
+          "damage_class": "special",
+          "stat_changes": [
+            {
+              "change": -1,
+              "stat": {
+                "name": "accuracy",
+                "url": "https://pokeapi.co/api/v2/stat/7/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 19,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "amnesia",
+          "name_fr": "Amnésie",
+          "type": "Psy",
+          "damage_class": "status",
+          "stat_changes": [
+            {
+              "change": 2,
+              "stat": {
+                "name": "special-defense",
+                "url": "https://pokeapi.co/api/v2/stat/5/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 21,
+          "power": 75,
+          "pp": 20,
+          "max_pp": 20
+        }
+      ]
+    },
+    {
+      "name": "Roussil",
+      "level": 23,
+      "type": [
+        "Feu"
+      ],
+      "hp": 77,
+      "attack": 37,
+      "defense": 33,
+      "speed": 38,
+      "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
+      "exp": 1955,
+      "exp_to_next": 2665,
+      "current_hp": 77,
+      "refused_moves": [],
+      "forgotten_moves": [],
+      "moves": [
+        {
+          "name": "flame-charge",
+          "name_fr": "Nitrocharge",
+          "type": "Feu",
+          "damage_class": "physical",
+          "stat_changes": [
+            {
+              "change": 1,
+              "stat": {
+                "name": "speed",
+                "url": "https://pokeapi.co/api/v2/stat/6/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 14,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "psybeam",
+          "name_fr": "Rafale Psy",
+          "type": "Psy",
+          "damage_class": "special",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 18,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        },
+        {
+          "name": "fire-spin",
+          "name_fr": "Danse Flammes",
+          "type": "Feu",
+          "damage_class": "special",
+          "stat_changes": [],
+          "heal_percent": 0,
+          "level": 22,
+          "power": 75,
+          "pp": 20,
+          "max_pp": 20
+        },
+        {
+          "name": "howl",
+          "name_fr": "Grondement",
+          "type": "Normal",
+          "damage_class": "status",
+          "stat_changes": [
+            {
+              "change": 1,
+              "stat": {
+                "name": "attack",
+                "url": "https://pokeapi.co/api/v2/stat/2/"
+              }
+            }
+          ],
+          "heal_percent": 0,
+          "level": 11,
+          "power": 60,
+          "pp": 25,
+          "max_pp": 25
+        }
+      ]
+    },
+    {
+      "name": "Carmadura",
+      "level": 26,
+      "hp": 82,
+      "attack": 54,
+      "defense": 53,
+      "speed": 45,
+      "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
+      "exp": 0,
+      "exp_to_next": 3400,
+      "current_hp": 82
+    }
+  ]
+}

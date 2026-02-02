@@ -1,0 +1,2260 @@
+{
+  "growl": {
+    "name_fr": "Rugissement",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "scratch": {
+    "name_fr": "Griffe",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "confusion": {
+    "name_fr": "Choc Mental",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "tail-whip": {
+    "name_fr": "Mimi-Queue",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "double-team": {
+    "name_fr": "Reflet",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "evasion",
+          "url": "https://pokeapi.co/api/v2/stat/8/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "ember": {
+    "name_fr": "Flammèche",
+    "type": "Feu",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "disarming-voice": {
+    "name_fr": "Voix Enjôleuse",
+    "type": "Fée",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "howl": {
+    "name_fr": "Grondement",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "gust": {
+    "name_fr": "Tornade",
+    "type": "Vol",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "tackle": {
+    "name_fr": "Charge",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "quick-attack": {
+    "name_fr": "Vive-Attaque",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "wing-attack": {
+    "name_fr": "Cru-Ailes",
+    "type": "Vol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "pound": {
+    "name_fr": "Écras’Face",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "water-gun": {
+    "name_fr": "Pistolet à O",
+    "type": "Eau",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "bubble": {
+    "name_fr": "Écume",
+    "type": "Eau",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "charm": {
+    "name_fr": "Charme",
+    "type": "Fée",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "water-sport": {
+    "name_fr": "Tourniquet",
+    "type": "Eau",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "flame-charge": {
+    "name_fr": "Nitrocharge",
+    "type": "Feu",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "leer": {
+    "name_fr": "Groz’Yeux",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "low-kick": {
+    "name_fr": "Balayage",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sand-attack": {
+    "name_fr": "Jet de Sable",
+    "type": "Sol",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "accuracy",
+          "url": "https://pokeapi.co/api/v2/stat/7/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "feint-attack": {
+    "name_fr": "Feinte",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "headbutt": {
+    "name_fr": "Coup d’Boule",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "swagger": {
+    "name_fr": "Vantardise",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "powder-snow": {
+    "name_fr": "Poudreuse",
+    "type": "Glace",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "bide": {
+    "name_fr": "Patience",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "icy-wind": {
+    "name_fr": "Vent Glace",
+    "type": "Glace",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "play-nice": {
+    "name_fr": "Camaraderie",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "swords-dance": {
+    "name_fr": "Danse Lames",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "fury-cutter": {
+    "name_fr": "Taillade",
+    "type": "Insecte",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "metal-sound": {
+    "name_fr": "Strido-Son",
+    "type": "Acier",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "pursuit": {
+    "name_fr": "Poursuite",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "psywave": {
+    "name_fr": "Vague Psy",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "reflect": {
+    "name_fr": "Protection",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "rollout": {
+    "name_fr": "Roulade",
+    "type": "Roche",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "snatch": {
+    "name_fr": "Saisie",
+    "type": "Ténèbres",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "psybeam": {
+    "name_fr": "Rafale Psy",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "astonish": {
+    "name_fr": "Étonnement",
+    "type": "Spectre",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "magnitude": {
+    "name_fr": "Ampleur",
+    "type": "Sol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "minimize": {
+    "name_fr": "Lilliput",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "evasion",
+          "url": "https://pokeapi.co/api/v2/stat/8/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "constrict": {
+    "name_fr": "Constriction",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "focus-energy": {
+    "name_fr": "Puissance",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "splash": {
+    "name_fr": "Trempette",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "copycat": {
+    "name_fr": "Photocopie",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "wood-hammer": {
+    "name_fr": "Martobois",
+    "type": "Plante",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "baby-doll-eyes": {
+    "name_fr": "Regard Touchant",
+    "type": "Fée",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "shadow-sneak": {
+    "name_fr": "Ombre Portée",
+    "type": "Spectre",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "string-shot": {
+    "name_fr": "Sécrétion",
+    "type": "Insecte",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "bug-bite": {
+    "name_fr": "Piqûre",
+    "type": "Insecte",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "rage": {
+    "name_fr": "Frénésie",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "bite": {
+    "name_fr": "Morsure",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "torment": {
+    "name_fr": "Tourmente",
+    "type": "Ténèbres",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "helping-hand": {
+    "name_fr": "Coup d’Main",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "double-kick": {
+    "name_fr": "Double Pied",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "slam": {
+    "name_fr": "Souplesse",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "mud-shot": {
+    "name_fr": "Tir de Boue",
+    "type": "Sol",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "fury-swipes": {
+    "name_fr": "Combo-Griffe",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "poison-gas": {
+    "name_fr": "Gaz Toxik",
+    "type": "Poison",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sweet-scent": {
+    "name_fr": "Doux Parfum",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "evasion",
+          "url": "https://pokeapi.co/api/v2/stat/8/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "dragon-rage": {
+    "name_fr": "Draco-Rage",
+    "type": "Dragon",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "poison-fang": {
+    "name_fr": "Crochet Venin",
+    "type": "Poison",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "smog": {
+    "name_fr": "Purédpois",
+    "type": "Poison",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "karate-chop": {
+    "name_fr": "Poing Karaté",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "low-sweep": {
+    "name_fr": "Balayette",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "double-hit": {
+    "name_fr": "Coup Double",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "night-shade": {
+    "name_fr": "Ombre Nocturne",
+    "type": "Spectre",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "confuse-ray": {
+    "name_fr": "Onde Folie",
+    "type": "Spectre",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "lick": {
+    "name_fr": "Léchouille",
+    "type": "Spectre",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "spite": {
+    "name_fr": "Dépit",
+    "type": "Spectre",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "mean-look": {
+    "name_fr": "Regard Noir",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "curse": {
+    "name_fr": "Malédiction",
+    "type": "Spectre",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sucker-punch": {
+    "name_fr": "Coup Bas",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sand-tomb": {
+    "name_fr": "Tourbi-Sable",
+    "type": "Sol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "peck": {
+    "name_fr": "Picpic",
+    "type": "Vol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "laser-focus": {
+    "name_fr": "Affilage",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "hyper-fang": {
+    "name_fr": "Croc de Mort",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "scary-face": {
+    "name_fr": "Grimace",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "covet": {
+    "name_fr": "Implore",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "fake-tears": {
+    "name_fr": "Croco Larme",
+    "type": "Ténèbres",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "agility": {
+    "name_fr": "Hâte",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "bulldoze": {
+    "name_fr": "Piétisol",
+    "type": "Sol",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "dig": {
+    "name_fr": "Tunnel",
+    "type": "Sol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "earth-power": {
+    "name_fr": "Telluriforce",
+    "type": "Sol",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "take-down": {
+    "name_fr": "Bélier",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "magnet-rise": {
+    "name_fr": "Vol Magnétik",
+    "type": "Electrik",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "metal-claw": {
+    "name_fr": "Griffe Acier",
+    "type": "Acier",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "harden": {
+    "name_fr": "Armure",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "power-trip": {
+    "name_fr": "Arrogance",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "hone-claws": {
+    "name_fr": "Aiguisage",
+    "type": "Ténèbres",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "accuracy",
+          "url": "https://pokeapi.co/api/v2/stat/7/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "fury-attack": {
+    "name_fr": "Furie",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "pluck": {
+    "name_fr": "Picore",
+    "type": "Vol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "roar": {
+    "name_fr": "Hurlement",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "stomp": {
+    "name_fr": "Écrasement",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "stealth-rock": {
+    "name_fr": "Piège de Roc",
+    "type": "Roche",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "ancient-power": {
+    "name_fr": "Pouvoir Antique",
+    "type": "Roche",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "brick-break": {
+    "name_fr": "Casse-Brique",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "hidden-power": {
+    "name_fr": "Puissance Cachée",
+    "type": "Normal",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "light-screen": {
+    "name_fr": "Mur Lumière",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "recover": {
+    "name_fr": "Soin",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 50
+  },
+  "psyshock": {
+    "name_fr": "Choc Psy",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "endeavor": {
+    "name_fr": "Effort",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "mud-bomb": {
+    "name_fr": "Boue-Bombe",
+    "type": "Sol",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "accuracy",
+          "url": "https://pokeapi.co/api/v2/stat/7/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "amnesia": {
+    "name_fr": "Amnésie",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "assurance": {
+    "name_fr": "Assurance",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "mud-slap": {
+    "name_fr": "Coud’Boue",
+    "type": "Sol",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "accuracy",
+          "url": "https://pokeapi.co/api/v2/stat/7/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "embargo": {
+    "name_fr": "Embargo",
+    "type": "Ténèbres",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "crunch": {
+    "name_fr": "Mâchouille",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "poison-powder": {
+    "name_fr": "Poudre Toxik",
+    "type": "Poison",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "stun-spore": {
+    "name_fr": "Para-Spore",
+    "type": "Plante",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sleep-powder": {
+    "name_fr": "Poudre Dodo",
+    "type": "Plante",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "supersonic": {
+    "name_fr": "Ultrason",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "whirlwind": {
+    "name_fr": "Cyclone",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "vine-whip": {
+    "name_fr": "Fouet Lianes",
+    "type": "Plante",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "wrap": {
+    "name_fr": "Ligotage",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "growth": {
+    "name_fr": "Croissance",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "magical-leaf": {
+    "name_fr": "Feuille Magik",
+    "type": "Plante",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "leaf-tornado": {
+    "name_fr": "Phytomixeur",
+    "type": "Plante",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "accuracy",
+          "url": "https://pokeapi.co/api/v2/stat/7/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "teleport": {
+    "name_fr": "Téléport",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "lucky-chant": {
+    "name_fr": "Air Veinard",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "calm-mind": {
+    "name_fr": "Plénitude",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "draining-kiss": {
+    "name_fr": "Vampibaiser",
+    "type": "Fée",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 75
+  },
+  "life-dew": {
+    "name_fr": "Fontaine de Vie",
+    "type": "Eau",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "rock-throw": {
+    "name_fr": "Jet-Pierres",
+    "type": "Roche",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "odor-sleuth": {
+    "name_fr": "Flair",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "rock-tomb": {
+    "name_fr": "Tomberoche",
+    "type": "Roche",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "rock-slide": {
+    "name_fr": "Éboulement",
+    "type": "Roche",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "leech-seed": {
+    "name_fr": "Vampigraine",
+    "type": "Plante",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "mega-drain": {
+    "name_fr": "Méga-Sangsue",
+    "type": "Plante",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 50
+  },
+  "leaf-blade": {
+    "name_fr": "Lame Feuille",
+    "type": "Plante",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "coil": {
+    "name_fr": "Enroulement",
+    "type": "Poison",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "accuracy",
+          "url": "https://pokeapi.co/api/v2/stat/7/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "giga-drain": {
+    "name_fr": "Giga-Sangsue",
+    "type": "Plante",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 50
+  },
+  "double-slap": {
+    "name_fr": "Torgnoles",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "flame-burst": {
+    "name_fr": "Rebondifeu",
+    "type": "Feu",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "toxic": {
+    "name_fr": "Toxik",
+    "type": "Poison",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "incinerate": {
+    "name_fr": "Calcination",
+    "type": "Feu",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "nasty-plot": {
+    "name_fr": "Machination",
+    "type": "Ténèbres",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "venoshock": {
+    "name_fr": "Choc Venin",
+    "type": "Poison",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "flamethrower": {
+    "name_fr": "Lance-Flammes",
+    "type": "Feu",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "venom-drench": {
+    "name_fr": "Piège de Venin",
+    "type": "Poison",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": -1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      },
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "dragon-pulse": {
+    "name_fr": "Draco-Choc",
+    "type": "Dragon",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "brave-bird": {
+    "name_fr": "Rapace",
+    "type": "Vol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "thunder-shock": {
+    "name_fr": "Éclair",
+    "type": "Electrik",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sweet-kiss": {
+    "name_fr": "Doux Baiser",
+    "type": "Fée",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "thunder-wave": {
+    "name_fr": "Cage Éclair",
+    "type": "Electrik",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "electro-ball": {
+    "name_fr": "Boule Élek",
+    "type": "Electrik",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "nuzzle": {
+    "name_fr": "Frotte-Frimousse",
+    "type": "Electrik",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "swift": {
+    "name_fr": "Météores",
+    "type": "Normal",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "spark": {
+    "name_fr": "Étincelle",
+    "type": "Electrik",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "feint": {
+    "name_fr": "Ruse",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "discharge": {
+    "name_fr": "Coup d’Jus",
+    "type": "Electrik",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "thunder": {
+    "name_fr": "Fatal-Foudre",
+    "type": "Electrik",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "disable": {
+    "name_fr": "Entrave",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "psychic": {
+    "name_fr": "Psyko",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "psych-up": {
+    "name_fr": "Boost",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "miracle-eye": {
+    "name_fr": "Œil Miracle",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "future-sight": {
+    "name_fr": "Prescience",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "smokescreen": {
+    "name_fr": "Brouillard",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "accuracy",
+          "url": "https://pokeapi.co/api/v2/stat/7/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "twister": {
+    "name_fr": "Ouragan",
+    "type": "Dragon",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "dragon-tail": {
+    "name_fr": "Draco-Queue",
+    "type": "Dragon",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "acid": {
+    "name_fr": "Acide",
+    "type": "Poison",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "camouflage": {
+    "name_fr": "Camouflage",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "superpower": {
+    "name_fr": "Surpuissance",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": -1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "aqua-jet": {
+    "name_fr": "Aqua-Jet",
+    "type": "Eau",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "brine": {
+    "name_fr": "Saumure",
+    "type": "Eau",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "endure": {
+    "name_fr": "Ténacité",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "snowscape": {
+    "name_fr": "Snowscape",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "slash": {
+    "name_fr": "Tranche",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "flail": {
+    "name_fr": "Gigotage",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "icicle-crash": {
+    "name_fr": "Chute Glace",
+    "type": "Glace",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "rest": {
+    "name_fr": "Repos",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "blizzard": {
+    "name_fr": "Blizzard",
+    "type": "Glace",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "baton-pass": {
+    "name_fr": "Relais",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "fire-spin": {
+    "name_fr": "Danse Flammes",
+    "type": "Feu",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "shadow-punch": {
+    "name_fr": "Poing Ombre",
+    "type": "Spectre",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "payback": {
+    "name_fr": "Représailles",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "hypnosis": {
+    "name_fr": "Hypnose",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "bullet-punch": {
+    "name_fr": "Pisto-Poing",
+    "type": "Acier",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "mach-punch": {
+    "name_fr": "Mach Punch",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "foresight": {
+    "name_fr": "Clairvoyance",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "revenge": {
+    "name_fr": "Vendetta",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "refresh": {
+    "name_fr": "Régénération",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "bubble-beam": {
+    "name_fr": "Bulles d’O",
+    "type": "Eau",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "seismic-toss": {
+    "name_fr": "Frappe Atlas",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "cosmic-power": {
+    "name_fr": "Force Cosmique",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "natural-gift": {
+    "name_fr": "Don Naturel",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "punishment": {
+    "name_fr": "Punition",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "gravity": {
+    "name_fr": "Gravité",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "hyper-voice": {
+    "name_fr": "Mégaphone",
+    "type": "Normal",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "taunt": {
+    "name_fr": "Provoc",
+    "type": "Ténèbres",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "screech": {
+    "name_fr": "Grincement",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "tri-attack": {
+    "name_fr": "Triplattaque",
+    "type": "Normal",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "night-slash": {
+    "name_fr": "Tranche-Nuit",
+    "type": "Ténèbres",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "rototiller": {
+    "name_fr": "Fertilisation",
+    "type": "Sol",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "charge": {
+    "name_fr": "Chargeur",
+    "type": "Electrik",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "mimic": {
+    "name_fr": "Copie",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "stockpile": {
+    "name_fr": "Stockage",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "hex": {
+    "name_fr": "Châtiment",
+    "type": "Spectre",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "mystical-fire": {
+    "name_fr": "Feu Ensorcelé",
+    "type": "Feu",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "spit-up": {
+    "name_fr": "Relâche",
+    "type": "Normal",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "swallow": {
+    "name_fr": "Avale",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "self-destruct": {
+    "name_fr": "Destruction",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "extrasensory": {
+    "name_fr": "Extrasenseur",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "ominous-wind": {
+    "name_fr": "Vent Mauvais",
+    "type": "Spectre",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "shadow-ball": {
+    "name_fr": "Ball’Ombre",
+    "type": "Spectre",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "explosion": {
+    "name_fr": "Explosion",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "dream-eater": {
+    "name_fr": "Dévorêve",
+    "type": "Psy",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 50
+  },
+  "destiny-bond": {
+    "name_fr": "Lien du Destin",
+    "type": "Spectre",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "dark-pulse": {
+    "name_fr": "Vibrobscur",
+    "type": "Ténèbres",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "autotomize": {
+    "name_fr": "Allègement",
+    "type": "Acier",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "aerial-ace": {
+    "name_fr": "Aéropique",
+    "type": "Vol",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "retaliate": {
+    "name_fr": "Vengeance",
+    "type": "Normal",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "iron-defense": {
+    "name_fr": "Mur de Fer",
+    "type": "Acier",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 2,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "power-trick": {
+    "name_fr": "Astuce Force",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "iron-head": {
+    "name_fr": "Tête de Fer",
+    "type": "Acier",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sacred-sword": {
+    "name_fr": "Lame Sainte",
+    "type": "Combat",
+    "damage_class": "physical",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "tailwind": {
+    "name_fr": "Vent Arrière",
+    "type": "Vol",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "rage-powder": {
+    "name_fr": "Poudre Fureur",
+    "type": "Insecte",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "captivate": {
+    "name_fr": "Séduction",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": -2,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "safeguard": {
+    "name_fr": "Rune Protect",
+    "type": "Normal",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "bug-buzz": {
+    "name_fr": "Bourdon",
+    "type": "Insecte",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": -1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "air-slash": {
+    "name_fr": "Lame d’Air",
+    "type": "Vol",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "quiver-dance": {
+    "name_fr": "Papillodanse",
+    "type": "Insecte",
+    "damage_class": "status",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "silver-wind": {
+    "name_fr": "Vent Argenté",
+    "type": "Insecte",
+    "damage_class": "special",
+    "stat_changes": [
+      {
+        "change": 1,
+        "stat": {
+          "name": "attack",
+          "url": "https://pokeapi.co/api/v2/stat/2/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "defense",
+          "url": "https://pokeapi.co/api/v2/stat/3/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-attack",
+          "url": "https://pokeapi.co/api/v2/stat/4/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "special-defense",
+          "url": "https://pokeapi.co/api/v2/stat/5/"
+        }
+      },
+      {
+        "change": 1,
+        "stat": {
+          "name": "speed",
+          "url": "https://pokeapi.co/api/v2/stat/6/"
+        }
+      }
+    ],
+    "heal_percent": 0
+  },
+  "will-o-wisp": {
+    "name_fr": "Feu Follet",
+    "type": "Feu",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "sunny-day": {
+    "name_fr": "Zénith",
+    "type": "Feu",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "magic-room": {
+    "name_fr": "Zone Magique",
+    "type": "Psy",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "fire-blast": {
+    "name_fr": "Déflagration",
+    "type": "Feu",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "wide-guard": {
+    "name_fr": "Garde Large",
+    "type": "Roche",
+    "damage_class": "status",
+    "stat_changes": [],
+    "heal_percent": 0
+  },
+  "clear-smog": {
+    "name_fr": "Bain de Smog",
+    "type": "Poison",
+    "damage_class": "special",
+    "stat_changes": [],
+    "heal_percent": 0
+  }
+}

@@ -1,0 +1,1395 @@
+{
+  "Vipélierre": {
+    "id": 495,
+    "pv": 45,
+    "attaque": 45,
+    "defense": 55,
+    "vitesse": 63,
+    "type": [
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png",
+    "evolutionStageRequired": 1
+  },
+  "Lianaja": {
+    "id": 496,
+    "pv": 60,
+    "attaque": 60,
+    "defense": 75,
+    "vitesse": 83,
+    "type": [
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+    "evolutionStageRequired": 16
+  },
+  "Majaspic": {
+    "id": 497,
+    "pv": 75,
+    "attaque": 75,
+    "defense": 95,
+    "vitesse": 113,
+    "type": [
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png",
+    "evolutionStageRequired": 36
+  },
+  "Tiplouf": {
+    "id": 393,
+    "pv": 53,
+    "attaque": 56,
+    "defense": 54,
+    "vitesse": 40,
+    "type": [
+      "Eau"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png",
+    "evolutionStageRequired": 1
+  },
+  "Prinplouf": {
+    "id": 394,
+    "pv": 64,
+    "attaque": 73,
+    "defense": 72,
+    "vitesse": 50,
+    "type": [
+      "Eau"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/394.png",
+    "evolutionStageRequired": 16
+  },
+  "Pingoléon": {
+    "id": 395,
+    "pv": 84,
+    "attaque": 98,
+    "defense": 94,
+    "vitesse": 60,
+    "type": [
+      "Eau",
+      "Acier"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/395.png",
+    "evolutionStageRequired": 36
+  },
+  "Feunnec": {
+    "id": 653,
+    "pv": 40,
+    "attaque": 53,
+    "defense": 50,
+    "vitesse": 60,
+    "type": [
+      "Feu"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
+    "evolutionStageRequired": 1
+  },
+  "Roussil": {
+    "id": 654,
+    "pv": 59,
+    "attaque": 74,
+    "defense": 64,
+    "vitesse": 73,
+    "type": [
+      "Feu"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/654.png",
+    "evolutionStageRequired": 16
+  },
+  "Goupelin": {
+    "id": 655,
+    "pv": 75,
+    "attaque": 91,
+    "defense": 86,
+    "vitesse": 104,
+    "type": [
+      "Feu",
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/655.png",
+    "evolutionStageRequired": 36
+  },
+  "Chenipan": {
+    "id": 10,
+    "pv": 45,
+    "attaque": 25,
+    "defense": 27,
+    "vitesse": 45,
+    "type": [
+      "Insecte"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+    "evolutionStageRequired": 1
+  },
+  "Chrysacier": {
+    "id": 11,
+    "pv": 50,
+    "attaque": 22,
+    "defense": 40,
+    "vitesse": 30,
+    "type": [
+      "Insecte"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+    "evolutionStageRequired": 7
+  },
+  "Papilusion": {
+    "id": 12,
+    "pv": 60,
+    "attaque": 67,
+    "defense": 65,
+    "vitesse": 70,
+    "type": [
+      "Insecte",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+    "evolutionStageRequired": 10
+  },
+  "Rattata": {
+    "id": 19,
+    "pv": 30,
+    "attaque": 40,
+    "defense": 35,
+    "vitesse": 72,
+    "type": [
+      "Normal"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+    "evolutionStageRequired": 1
+  },
+  "Rattatac": {
+    "id": 20,
+    "pv": 55,
+    "attaque": 65,
+    "defense": 65,
+    "vitesse": 97,
+    "type": [
+      "Normal"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+    "evolutionStageRequired": 20
+  },
+  "Pichu": {
+    "id": 172,
+    "pv": 20,
+    "attaque": 37,
+    "defense": 25,
+    "vitesse": 60,
+    "type": [
+      "Electrik"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
+    "evolutionStageRequired": 1
+  },
+  "Pikachu": {
+    "id": 25,
+    "pv": 35,
+    "attaque": 52,
+    "defense": 45,
+    "vitesse": 90,
+    "type": [
+      "Electrik"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+    "evolutionStageRequired": 10
+  },
+  "Raichu": {
+    "id": 26,
+    "pv": 60,
+    "attaque": 90,
+    "defense": 67,
+    "vitesse": 110,
+    "type": [
+      "Electrik"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+    "evolutionStageRequired": 26
+  },
+  "Nirondelle": {
+    "id": 276,
+    "pv": 40,
+    "attaque": 42,
+    "defense": 30,
+    "vitesse": 85,
+    "type": [
+      "Normal",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png",
+    "evolutionStageRequired": 1
+  },
+  "Hélédelle": {
+    "id": 277,
+    "pv": 60,
+    "attaque": 80,
+    "defense": 55,
+    "vitesse": 125,
+    "type": [
+      "Normal",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png",
+    "evolutionStageRequired": 20
+  },
+  "Tarsal": {
+    "id": 280,
+    "pv": 28,
+    "attaque": 35,
+    "defense": 30,
+    "vitesse": 40,
+    "type": [
+      "Psy",
+      "Fée"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/280.png",
+    "evolutionStageRequired": 1
+  },
+  "Kirlia": {
+    "id": 281,
+    "pv": 38,
+    "attaque": 50,
+    "defense": 45,
+    "vitesse": 50,
+    "type": [
+      "Psy",
+      "Fée"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png",
+    "evolutionStageRequired": 20
+  },
+  "Gardevoir": {
+    "id": 282,
+    "pv": 68,
+    "attaque": 95,
+    "defense": 90,
+    "vitesse": 80,
+    "type": [
+      "Psy",
+      "Fée"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/282.png",
+    "evolutionStageRequired": 30
+  },
+  "Teddiursa": {
+    "id": 216,
+    "pv": 60,
+    "attaque": 65,
+    "defense": 50,
+    "vitesse": 40,
+    "type": [
+      "Normal"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png",
+    "evolutionStageRequired": 1
+  },
+  "Ursaring": {
+    "id": 217,
+    "pv": 90,
+    "attaque": 102,
+    "defense": 75,
+    "vitesse": 55,
+    "type": [
+      "Normal"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+    "evolutionStageRequired": 30
+  },
+  "Magicarpe": {
+    "id": 129,
+    "pv": 20,
+    "attaque": 12,
+    "defense": 37,
+    "vitesse": 80,
+    "type": [
+      "Eau"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+    "evolutionStageRequired": 1
+  },
+  "Léviator": {
+    "id": 130,
+    "pv": 95,
+    "attaque": 92,
+    "defense": 89,
+    "vitesse": 81,
+    "type": [
+      "Eau",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+    "evolutionStageRequired": 20
+  },
+  "Draby": {
+    "id": 371,
+    "pv": 45,
+    "attaque": 57,
+    "defense": 45,
+    "vitesse": 50,
+    "type": [
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/371.png",
+    "evolutionStageRequired": 1
+  },
+  "Drackhaus": {
+    "id": 372,
+    "pv": 65,
+    "attaque": 77,
+    "defense": 75,
+    "vitesse": 50,
+    "type": [
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+    "evolutionStageRequired": 30
+  },
+  "Drattak": {
+    "id": 373,
+    "pv": 95,
+    "attaque": 122,
+    "defense": 80,
+    "vitesse": 100,
+    "type": [
+      "Dragon",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+    "evolutionStageRequired": 55
+  },
+  "Terhal": {
+    "id": 374,
+    "pv": 40,
+    "attaque": 45,
+    "defense": 70,
+    "vitesse": 30,
+    "type": [
+      "Acier",
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/374.png",
+    "evolutionStageRequired": 1
+  },
+  "Métang": {
+    "id": 375,
+    "pv": 60,
+    "attaque": 65,
+    "defense": 90,
+    "vitesse": 50,
+    "type": [
+      "Acier",
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
+    "evolutionStageRequired": 20
+  },
+  "Métalosse": {
+    "id": 376,
+    "pv": 80,
+    "attaque": 115,
+    "defense": 110,
+    "vitesse": 70,
+    "type": [
+      "Acier",
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png",
+    "evolutionStageRequired": 45
+  },
+  "Etourmi": {
+    "id": 396,
+    "pv": 40,
+    "attaque": 42,
+    "defense": 30,
+    "vitesse": 60,
+    "type": [
+      "Normal",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png",
+    "evolutionStageRequired": 1
+  },
+  "Etourvol": {
+    "id": 397,
+    "pv": 55,
+    "attaque": 57,
+    "defense": 45,
+    "vitesse": 80,
+    "type": [
+      "Normal",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png",
+    "evolutionStageRequired": 20
+  },
+  "Etouraptor": {
+    "id": 398,
+    "pv": 85,
+    "attaque": 85,
+    "defense": 65,
+    "vitesse": 100,
+    "type": [
+      "Normal",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/398.png",
+    "evolutionStageRequired": 40
+  },
+  "Riolu": {
+    "id": 447,
+    "pv": 40,
+    "attaque": 52,
+    "defense": 40,
+    "vitesse": 60,
+    "type": [
+      "Combat"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png",
+    "evolutionStageRequired": 1
+  },
+  "Lucario": {
+    "id": 448,
+    "pv": 70,
+    "attaque": 112,
+    "defense": 70,
+    "vitesse": 90,
+    "type": [
+      "Combat",
+      "Acier"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+    "evolutionStageRequired": 30
+  },
+  "Mascaïman": {
+    "id": 551,
+    "pv": 50,
+    "attaque": 53,
+    "defense": 35,
+    "vitesse": 65,
+    "type": [
+      "Sol",
+      "Ténèbres"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/551.png",
+    "evolutionStageRequired": 1
+  },
+  "Escroco": {
+    "id": 552,
+    "pv": 60,
+    "attaque": 63,
+    "defense": 45,
+    "vitesse": 74,
+    "type": [
+      "Sol",
+      "Ténèbres"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/552.png",
+    "evolutionStageRequired": 24
+  },
+  "Crocorible": {
+    "id": 553,
+    "pv": 95,
+    "attaque": 91,
+    "defense": 75,
+    "vitesse": 92,
+    "type": [
+      "Sol",
+      "Ténèbres"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png",
+    "evolutionStageRequired": 40
+  },
+  "Baggiguane": {
+    "id": 559,
+    "pv": 50,
+    "attaque": 55,
+    "defense": 70,
+    "vitesse": 48,
+    "type": [
+      "Ténèbres",
+      "Combat"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png",
+    "evolutionStageRequired": 1
+  },
+  "Baggaïd": {
+    "id": 560,
+    "pv": 65,
+    "attaque": 67,
+    "defense": 115,
+    "vitesse": 58,
+    "type": [
+      "Ténèbres",
+      "Combat"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png",
+    "evolutionStageRequired": 30
+  },
+  "Nucléos": {
+    "id": 577,
+    "pv": 45,
+    "attaque": 67,
+    "defense": 45,
+    "vitesse": 20,
+    "type": [
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png",
+    "evolutionStageRequired": 1
+  },
+  "Méios": {
+    "id": 578,
+    "pv": 65,
+    "attaque": 82,
+    "defense": 55,
+    "vitesse": 30,
+    "type": [
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+    "evolutionStageRequired": 30
+  },
+  "Symbios": {
+    "id": 579,
+    "pv": 110,
+    "attaque": 95,
+    "defense": 80,
+    "vitesse": 30,
+    "type": [
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png",
+    "evolutionStageRequired": 60
+  },
+  "Polarhume": {
+    "id": 613,
+    "pv": 55,
+    "attaque": 65,
+    "defense": 40,
+    "vitesse": 40,
+    "type": [
+      "Glace"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png",
+    "evolutionStageRequired": 1
+  },
+  "Polagriffe": {
+    "id": 614,
+    "pv": 95,
+    "attaque": 100,
+    "defense": 80,
+    "vitesse": 50,
+    "type": [
+      "Glace"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
+    "evolutionStageRequired": 30
+  },
+  "Venalgue": {
+    "id": 690,
+    "pv": 50,
+    "attaque": 60,
+    "defense": 60,
+    "vitesse": 30,
+    "type": [
+      "Poison",
+      "Eau"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/690.png",
+    "evolutionStageRequired": 1
+  },
+  "Kravarech": {
+    "id": 691,
+    "pv": 65,
+    "attaque": 86,
+    "defense": 106,
+    "vitesse": 44,
+    "type": [
+      "Poison",
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png",
+    "evolutionStageRequired": 30
+  },
+  "Rocabot": {
+    "id": 744,
+    "pv": 45,
+    "attaque": 47,
+    "defense": 40,
+    "vitesse": 60,
+    "type": [
+      "Roche"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png",
+    "evolutionStageRequired": 1
+  },
+  "Lougaroc": {
+    "id": 745,
+    "pv": 75,
+    "attaque": 85,
+    "defense": 65,
+    "vitesse": 112,
+    "type": [
+      "Roche"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/745.png",
+    "evolutionStageRequired": 25
+  },
+  "Tritox": {
+    "id": 757,
+    "pv": 48,
+    "attaque": 57,
+    "defense": 40,
+    "vitesse": 77,
+    "type": [
+      "Poison",
+      "Feu"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png",
+    "evolutionStageRequired": 1
+  },
+  "Malamandre": {
+    "id": 758,
+    "pv": 68,
+    "attaque": 87,
+    "defense": 60,
+    "vitesse": 117,
+    "type": [
+      "Poison",
+      "Feu"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png",
+    "evolutionStageRequired": 30
+  },
+  "Mimiqui": {
+    "id": 778,
+    "pv": 55,
+    "attaque": 70,
+    "defense": 92,
+    "vitesse": 96,
+    "type": [
+      "Spectre",
+      "Fée"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
+    "evolutionStageRequired": 1
+  },
+  "Griknot": {
+    "id": 443,
+    "pv": 58,
+    "attaque": 55,
+    "defense": 45,
+    "vitesse": 42,
+    "type": [
+      "Dragon",
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png",
+    "evolutionStageRequired": 1
+  },
+  "Carmache": {
+    "id": 444,
+    "pv": 68,
+    "attaque": 70,
+    "defense": 60,
+    "vitesse": 82,
+    "type": [
+      "Dragon",
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+    "evolutionStageRequired": 35
+  },
+  "Carchacrok": {
+    "id": 445,
+    "pv": 108,
+    "attaque": 105,
+    "defense": 90,
+    "vitesse": 102,
+    "type": [
+      "Dragon",
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
+    "evolutionStageRequired": 50
+  },
+  "Charbambin": {
+    "id": 935,
+    "pv": 40,
+    "attaque": 50,
+    "defense": 40,
+    "vitesse": 35,
+    "type": [
+      "Feu"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
+    "evolutionStageRequired": 1
+  },
+  "Carmadura": {
+    "id": 936,
+    "pv": 85,
+    "attaque": 92,
+    "defense": 90,
+    "vitesse": 75,
+    "type": [
+      "Feu",
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
+    "evolutionStageRequired": 24
+  },
+  "Mimantis": {
+    "id": 753,
+    "pv": 40,
+    "attaque": 52,
+    "defense": 35,
+    "vitesse": 35,
+    "type": [
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/753.png",
+    "evolutionStageRequired": 1
+  },
+  "Floramantis": {
+    "id": 754,
+    "pv": 70,
+    "attaque": 92,
+    "defense": 90,
+    "vitesse": 45,
+    "type": [
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/754.png",
+    "evolutionStageRequired": 35
+  },
+  "Frissonille": {
+    "id": 872,
+    "pv": 30,
+    "attaque": 35,
+    "defense": 32,
+    "vitesse": 20,
+    "type": [
+      "Glace",
+      "Insecte"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png",
+    "evolutionStageRequired": 1
+  },
+  "Beldeneige": {
+    "id": 873,
+    "pv": 70,
+    "attaque": 95,
+    "defense": 75,
+    "vitesse": 65,
+    "type": [
+      "Glace",
+      "Insecte"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png",
+    "evolutionStageRequired": 30
+  },
+  "Fantominus": {
+    "id": 92,
+    "pv": 30,
+    "attaque": 67,
+    "defense": 32,
+    "vitesse": 80,
+    "type": [
+      "Spectre",
+      "Poison"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+    "evolutionStageRequired": 1
+  },
+  "Spectrum": {
+    "id": 93,
+    "pv": 45,
+    "attaque": 82,
+    "defense": 50,
+    "vitesse": 95,
+    "type": [
+      "Spectre",
+      "Poison"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+    "evolutionStageRequired": 25
+  },
+  "Ectoplasma": {
+    "id": 94,
+    "pv": 60,
+    "attaque": 97,
+    "defense": 67,
+    "vitesse": 110,
+    "type": [
+      "Spectre",
+      "Poison"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+    "evolutionStageRequired": 45
+  },
+  "Baudrive": {
+    "id": 425,
+    "pv": 90,
+    "attaque": 55,
+    "defense": 39,
+    "vitesse": 70,
+    "type": [
+      "Spectre",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/425.png",
+    "evolutionStageRequired": 1
+  },
+  "Grodrive": {
+    "id": 426,
+    "pv": 150,
+    "attaque": 85,
+    "defense": 49,
+    "vitesse": 80,
+    "type": [
+      "Spectre",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/426.png",
+    "evolutionStageRequired": 30
+  },
+  "Axoloto": {
+    "id": 194,
+    "pv": 55,
+    "attaque": 35,
+    "defense": 35,
+    "vitesse": 15,
+    "type": [
+      "Eau",
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/194.png",
+    "evolutionStageRequired": 1
+  },
+  "Terraiste": {
+    "id": 980,
+    "pv": 130,
+    "attaque": 60,
+    "defense": 80,
+    "vitesse": 20,
+    "type": [
+      "Poison",
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/980.png",
+    "evolutionStageRequired": 30
+  },
+  "Ptyranidur": {
+    "id": 696,
+    "pv": 58,
+    "attaque": 67,
+    "defense": 61,
+    "vitesse": 48,
+    "type": [
+      "Roche",
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png",
+    "evolutionStageRequired": 1
+  },
+  "Rexillius": {
+    "id": 697,
+    "pv": 82,
+    "attaque": 95,
+    "defense": 89,
+    "vitesse": 71,
+    "type": [
+      "Roche",
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
+    "evolutionStageRequired": 30
+  },
+  "Evoli": {
+    "id": 133,
+    "pv": 55,
+    "attaque": 50,
+    "defense": 57,
+    "vitesse": 55,
+    "type": [
+      "Normal"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "evolutionStageRequired": 1
+  },
+  "Zorua": {
+    "id": 570,
+    "pv": 40,
+    "attaque": 72,
+    "defense": 40,
+    "vitesse": 65,
+    "type": [
+      "Ténèbres"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png",
+    "evolutionStageRequired": 1
+  },
+  "Zoroark": {
+    "id": 571,
+    "pv": 60,
+    "attaque": 112,
+    "defense": 60,
+    "vitesse": 105,
+    "type": [
+      "Ténèbres"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
+    "evolutionStageRequired": 30
+  },
+  "Taupiqueur": {
+    "id": 50,
+    "pv": 10,
+    "attaque": 45,
+    "defense": 35,
+    "vitesse": 95,
+    "type": [
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+    "evolutionStageRequired": 1
+  },
+  "Triopikeur": {
+    "id": 51,
+    "pv": 35,
+    "attaque": 75,
+    "defense": 60,
+    "vitesse": 120,
+    "type": [
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png",
+    "evolutionStageRequired": 20
+  },
+  "Machoc": {
+    "id": 66,
+    "pv": 70,
+    "attaque": 57,
+    "defense": 42,
+    "vitesse": 35,
+    "type": [
+      "Combat"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+    "evolutionStageRequired": 1
+  },
+  "Machopeur": {
+    "id": 67,
+    "pv": 80,
+    "attaque": 75,
+    "defense": 65,
+    "vitesse": 45,
+    "type": [
+      "Combat"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png",
+    "evolutionStageRequired": 28
+  },
+  "Mackogneur": {
+    "id": 68,
+    "pv": 90,
+    "attaque": 97,
+    "defense": 82,
+    "vitesse": 55,
+    "type": [
+      "Combat"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+    "evolutionStageRequired": 40
+  },
+  "Minisange": {
+    "id": 821,
+    "pv": 38,
+    "attaque": 40,
+    "defense": 35,
+    "vitesse": 57,
+    "type": [
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/821.png",
+    "evolutionStageRequired": 1
+  },
+  "Bleuseille": {
+    "id": 822,
+    "pv": 68,
+    "attaque": 55,
+    "defense": 55,
+    "vitesse": 77,
+    "type": [
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/822.png",
+    "evolutionStageRequired": 25
+  },
+  "Corvaillus": {
+    "id": 823,
+    "pv": 98,
+    "attaque": 70,
+    "defense": 95,
+    "vitesse": 67,
+    "type": [
+      "Vol",
+      "Acier"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png",
+    "evolutionStageRequired": 45
+  },
+  "Monorpale": {
+    "id": 679,
+    "pv": 45,
+    "attaque": 57,
+    "defense": 68,
+    "vitesse": 28,
+    "type": [
+      "Acier",
+      "Spectre"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png",
+    "evolutionStageRequired": 1
+  },
+  "Dimoclès": {
+    "id": 680,
+    "pv": 59,
+    "attaque": 77,
+    "defense": 99,
+    "vitesse": 35,
+    "type": [
+      "Acier",
+      "Spectre"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+    "evolutionStageRequired": 35
+  },
+  "Exagide": {
+    "id": 681,
+    "pv": 60,
+    "attaque": 50,
+    "defense": 140,
+    "vitesse": 60,
+    "type": [
+      "Acier",
+      "Spectre"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/681.png",
+    "evolutionStageRequired": 45
+  },
+  "Lixy": {
+    "id": 403,
+    "pv": 45,
+    "attaque": 52,
+    "defense": 34,
+    "vitesse": 45,
+    "type": [
+      "Electrik"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png",
+    "evolutionStageRequired": 1
+  },
+  "Luxio": {
+    "id": 404,
+    "pv": 60,
+    "attaque": 72,
+    "defense": 49,
+    "vitesse": 60,
+    "type": [
+      "Electrik"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/404.png",
+    "evolutionStageRequired": 15
+  },
+  "Luxray": {
+    "id": 405,
+    "pv": 80,
+    "attaque": 107,
+    "defense": 79,
+    "vitesse": 70,
+    "type": [
+      "Electrik"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
+    "evolutionStageRequired": 30
+  },
+  "Larveyette": {
+    "id": 540,
+    "pv": 45,
+    "attaque": 46,
+    "defense": 65,
+    "vitesse": 42,
+    "type": [
+      "Insecte",
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png",
+    "evolutionStageRequired": 1
+  },
+  "Couverdure": {
+    "id": 541,
+    "pv": 55,
+    "attaque": 56,
+    "defense": 85,
+    "vitesse": 42,
+    "type": [
+      "Insecte",
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/541.png",
+    "evolutionStageRequired": 20
+  },
+  "Manternel": {
+    "id": 542,
+    "pv": 75,
+    "attaque": 86,
+    "defense": 80,
+    "vitesse": 92,
+    "type": [
+      "Insecte",
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png",
+    "evolutionStageRequired": 40
+  },
+  "Scalpion": {
+    "id": 624,
+    "pv": 45,
+    "attaque": 62,
+    "defense": 55,
+    "vitesse": 60,
+    "type": [
+      "Ténèbres",
+      "Acier"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png",
+    "evolutionStageRequired": 1
+  },
+  "Scalproie": {
+    "id": 625,
+    "pv": 65,
+    "attaque": 92,
+    "defense": 85,
+    "vitesse": 70,
+    "type": [
+      "Ténèbres",
+      "Acier"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png",
+    "evolutionStageRequired": 30
+  },
+  "Noctali": {
+    "id": 197,
+    "pv": 95,
+    "attaque": 62,
+    "defense": 120,
+    "vitesse": 65,
+    "type": [
+      "Ténèbres"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+    "evolutionStageRequired": 30
+  },
+  "Arceus": {
+    "id": 493,
+    "pv": 120,
+    "attaque": 120,
+    "defense": 120,
+    "vitesse": 120,
+    "type": [
+      "Normal"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/493.png",
+    "evolutionStageRequired": 1
+  },
+  "Shaymin": {
+    "id": 492,
+    "pv": 100,
+    "attaque": 100,
+    "defense": 100,
+    "vitesse": 100,
+    "type": [
+      "Plante"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png",
+    "evolutionStageRequired": 1
+  },
+  "Kyogre": {
+    "id": 382,
+    "pv": 100,
+    "attaque": 125,
+    "defense": 115,
+    "vitesse": 90,
+    "type": [
+      "Eau"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png",
+    "evolutionStageRequired": 1
+  },
+  "Reshiram": {
+    "id": 643,
+    "pv": 100,
+    "attaque": 135,
+    "defense": 110,
+    "vitesse": 90,
+    "type": [
+      "Dragon",
+      "Feu"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png",
+    "evolutionStageRequired": 1
+  },
+  "Zekrom": {
+    "id": 644,
+    "pv": 100,
+    "attaque": 135,
+    "defense": 110,
+    "vitesse": 90,
+    "type": [
+      "Dragon",
+      "Electrik"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png",
+    "evolutionStageRequired": 1
+  },
+  "Koraidon": {
+    "id": 1007,
+    "pv": 100,
+    "attaque": 110,
+    "defense": 107,
+    "vitesse": 135,
+    "type": [
+      "Combat",
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
+    "evolutionStageRequired": 1
+  },
+  "Mewtwo": {
+    "id": 150,
+    "pv": 106,
+    "attaque": 132,
+    "defense": 90,
+    "vitesse": 130,
+    "type": [
+      "Psy"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+    "evolutionStageRequired": 1
+  },
+  "Genesect": {
+    "id": 649,
+    "pv": 71,
+    "attaque": 120,
+    "defense": 95,
+    "vitesse": 99,
+    "type": [
+      "Insecte",
+      "Acier"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
+    "evolutionStageRequired": 1
+  },
+  "Diancie": {
+    "id": 719,
+    "pv": 50,
+    "attaque": 100,
+    "defense": 150,
+    "vitesse": 50,
+    "type": [
+      "Roche",
+      "Fée"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/719.png",
+    "evolutionStageRequired": 1
+  },
+  "Groudon": {
+    "id": 383,
+    "pv": 100,
+    "attaque": 125,
+    "defense": 115,
+    "vitesse": 90,
+    "type": [
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png",
+    "evolutionStageRequired": 1
+  },
+  "Giratina": {
+    "id": 487,
+    "pv": 150,
+    "attaque": 100,
+    "defense": 120,
+    "vitesse": 90,
+    "type": [
+      "Spectre",
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
+    "evolutionStageRequired": 1
+  },
+  "Artikodin": {
+    "id": 144,
+    "pv": 90,
+    "attaque": 90,
+    "defense": 112,
+    "vitesse": 85,
+    "type": [
+      "Glace",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png",
+    "evolutionStageRequired": 1
+  },
+  "Dialga": {
+    "id": 483,
+    "pv": 100,
+    "attaque": 135,
+    "defense": 110,
+    "vitesse": 90,
+    "type": [
+      "Acier",
+      "Dragon"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+    "evolutionStageRequired": 1
+  },
+  "Zygarde": {
+    "id": 718,
+    "pv": 108,
+    "attaque": 90,
+    "defense": 108,
+    "vitesse": 95,
+    "type": [
+      "Dragon",
+      "Sol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png",
+    "evolutionStageRequired": 1
+  },
+  "Yveltal": {
+    "id": 717,
+    "pv": 126,
+    "attaque": 131,
+    "defense": 96,
+    "vitesse": 99,
+    "type": [
+      "Ténèbres",
+      "Vol"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png",
+    "evolutionStageRequired": 1
+  },
+  "Xerneas": {
+    "id": 716,
+    "pv": 126,
+    "attaque": 131,
+    "defense": 96,
+    "vitesse": 99,
+    "type": [
+      "Fée"
+    ],
+    "image_path": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png",
+    "evolutionStageRequired": 1
+  }
+}
