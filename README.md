@@ -13,7 +13,7 @@ Un jeu Pokémon créé avec Python et Pygame, inspiré des jeux classiques de la
 
 1. Clonez ce dépôt :
 ```bash
-git clone https://github.com/VOTRE_USERNAME/PokemonRemake.git
+git clone https://github.com/Evo-Ted/Pokemon-Remake-Python-.git
 cd PokemonRemake
 ```
 
